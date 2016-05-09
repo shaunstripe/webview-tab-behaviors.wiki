@@ -10,7 +10,7 @@ manner.  Here, we track how different WebViews handle Tab management.
 
 - __New Tab__ - a page can create a new tab
 - __Displaying Tabs__ - only the current tab is visible
-- __Navigating Tabs__ - paging back from a new tab will close the tab, and navigate back to the previous tab
+- __Navigating Tabs__ - paging back from a new tab with an empty history stack will close the tab, and navigate back to the previous tab
 
 ## Android WebView
 
